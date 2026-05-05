@@ -1,0 +1,25 @@
+# Large intermediate files — not tracked in GitHub
+int/
+pyscenic/*.loom
+pyscenic/*.feather
+pyscenic/adjacencies.tsv
+
+# R workspace and session files
+*.RData
+*.rds
+*.Rds
+
+# Output data files (too large for GitHub)
+*.csv
+*.xlsx
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Mac system files
+.DS_Store
+
+# Slurm job reports
+job_reports/

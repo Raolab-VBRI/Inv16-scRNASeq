@@ -6,16 +6,9 @@
 
 This repository contains all analysis code accompanying the manuscript:
 
-> **[Manuscript Title]**
-> [Author list], *[Journal]*, [Year]. DOI: [manuscript DOI]
-
-We performed single-cell RNA sequencing (scRNA-seq) on bone marrow from
-Inv(16) heterozygous (HET) and wild-type (WT) mice to characterize
-transcriptional differences in hematopoietic stem and progenitor cell (HSPC)
-populations. Analysis focuses on *Fli1* expression and regulon activity
-across short-term HSC (STHSC) and multipotent progenitor (MPP) compartments,
-using both differential expression (DESeq2) and transcription factor network
-inference (pySCENIC).
+> **[Cohesin haploinsufficiency and inv(16) cooperate to reinforce Fli1 gene transcriptional programs during acute myeloid leukemia initiation and maintenance]**
+> [ Alison E Meyer, Katelyn E Heimbruch, Kirthi Pulakanti, Cary Stelloh, Nataly Cruz-Rodriguez, Josiah Murray, Dandan Wang, Lisa Latzko, Sebastian Vosberg, Philipp A Greif, Lucio H Castilla, John A Pulikkan, Subramaniam Malarkannan, and Sridhar Rao], *[Journal-Leukemia(In preparation]*, [2026]. DOI: [manuscript DOI]
+We performed single-cell RNA sequencing (scRNA-seq) on bone marrow from Inv(16) heterozygous (HET) and wild-type (WT) mice to characterize transcriptional differences in LSK populations. Analysis focuses on *Fli1* expression and regulon activity across short-term HSC (STHSC) and multipotent progenitor (MPP) compartments,using both differential expression (DESeq2) and transcription factor network inference (pySCENIC).
 
 ---
 
@@ -45,7 +38,7 @@ Inv16-scRNAseq/
 
 | Data | Repository | Accession |
 |------|-----------|-----------|
-| Raw scRNA-seq (10x Genomics) | NCBI GEO | [GSE XXXXXX] |
+| Raw scRNA-seq (10x Genomics) | NCBI GEO | [GSE286946] |
 | Haemopedia mouse reference | haemosphere.org | `Haemopedia-Mouse-RNASeq_cpm.txt` |
 | pySCENIC TF list (mm10) | resources.aertslab.org | `allTFs_mm.txt` |
 | pySCENIC ranking databases | resources.aertslab.org | `mm10__refseq-r80__*.mc9nr.feather` |
